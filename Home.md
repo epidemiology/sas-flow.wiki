@@ -7,7 +7,7 @@ I created `sas-flow` with a few goals in mind:
 - **Organization:** I wanted a better way to organize my SAS code than putting everything in one monolithic file, or a bunch of separate, unconnected files.
 - **Collaboration:** It should be easy to share SAS code within a team of collaborators.
 - **Reproducibility:** It should be easy to re-run an analysis and reliably get the same results (no "where did that number come from?).
-- **Tooling:** I wanted to bring state-of-the-art programmer tools to my SAS code, specifically [Sublime Text][1] for editing code and [git][2] for storing it.
+- **Tooling:** I wanted to bring state-of-the-art programmer tools to my SAS code, specifically [Sublime Text](http://www.sublimetext.com/) for editing code and [git](http://git-scm.com/) for storing it.
 - **Good defaults:** I wanted an easy way to apply sensible SAS defaults at the beginning of each new analysis project.
 - **Mac support:** I run SAS in a Windows virtual machine on OS X, and I want to use Windows as little as possible. `sas-flow` lets me write my SAS code and view my output in OS X.
 
@@ -57,7 +57,7 @@ All the SAS code goes here.
 
 __For a small project__, you should create two additional files in this folder that hold my actual SAS code:
 
-1. `project_name/sas/cleaning.sas` to contain all data cleaning and data set generation code (pretty much all [`DATA` steps][3]).
+1. `project_name/sas/cleaning.sas` to contain all data cleaning and data set generation code (pretty much all [`DATA` steps](http://support.sas.com/rnd/base/datastep/index.html)).
 2. `project_name/sas/analysis.sas` to contain all my analysis code (`PROC WHATEVER`s).
 
 __For a more complex project__, you should additionally create a `project_name/sas/cleaning/` and/or a `project_name/sas/analysis/` folder and save your SAS code in multiple files in this folder. This makes it easier to run individual portions of the analysis. If you do this, each file should be independent (i.e. can be run in any order). If you do this, you can use the same technique used in `project_name/sas/master.sas` to reference the additional cleaning and analysis files. For example:
@@ -96,7 +96,7 @@ This file should explain everything needed for a random SAS programmer to pick u
 - The URL `http://epidemiology.github.io/sas-flow` and a prompt to read this documentation as a way to explain the folder structure, etc.
 
 ## Editing SAS code
-There are massive time-saving benefits from using [Sublime Text][4] to edit SAS code rather than the built-in SAS editor. `sas-flow` is build specifically for use with Sublime Text, which is a cross-platform general purpose text editing application (i.e. Notepad on steroids).
+There are massive time-saving benefits from using [Sublime Text](http://www.sublimetext.com/) to edit SAS code rather than the built-in SAS editor. `sas-flow` is build specifically for use with Sublime Text, which is a cross-platform general purpose text editing application (i.e. Notepad on steroids).
 
 The power of Sublime Text is best shown by example. Let's say you need to recode `'N/A'` to `' '` (missing) for a bunch of variables. Starting by copying the variable names from the first row of an Excel file, you can do the following in Sublime Text (playback is in real time):
 
@@ -106,27 +106,27 @@ Extrapolating from this simple example, it should be apparent how much time Subl
 
 - Multiline cursor (seen above).
 - Tabs for opening multiple files at once and a sidebar for navigating a project folder.
-- Advanced find and replace functionality with [regular expression][5] support.
+- Advanced find and replace functionality with [regular expression](https://en.wikipedia.org/wiki/Regular_expression) support.
 - Automatic reloading of changed files.
 
-A potential disadvantage of Sublime Text is that you cannot select and run a block of code as you can in the SAS editor. However, this is an [anti-pattern][6]: it requires repetitive text selection and mouse usage that is inefficient. `sas-flow` provides an alternative way to selectively run code through splitting up analysis SAS code into multiple files and running them individually.
+A potential disadvantage of Sublime Text is that you cannot select and run a block of code as you can in the SAS editor. However, this is an [anti-pattern](https://en.wikipedia.org/wiki/Anti-pattern): it requires repetitive text selection and mouse usage that is inefficient. `sas-flow` provides an alternative way to selectively run code through splitting up analysis SAS code into multiple files and running them individually.
 
 (It is possible to open `sas-flow` analysis SAS code directly in SAS and select-and-run in the SAS editor is usually done. This is useful for experimentation but is discouraged for serious coding in favor of Sublime Text.)
 
-New Sublime Text users should watch [this free screencast series][7], especially the following lessons:
+New Sublime Text users should watch [this free screencast series](http://net.tutsplus.com/articles/news/perfect-workflow-in-sublime-text-free-course/), especially the following lessons:
 
-- [Installation and base settings][8]
-- [Multiple cursors and incremental search][9]
-- [Split windows][10]
-- [Folder and file creation][11]
-- If you are already familiar with regular expressions, the [regular expressions][12] screencast may be helpful.
+- [Installation and base settings](https://tutsplus.com/lesson/installation-and-base-settings/)
+- [Multiple cursors and incremental search](https://tutsplus.com/lesson/multiple-cursors-and-incremental-search/)
+- [Split windows](https://tutsplus.com/lesson/configuring-and-mastering-split-windows/)
+- [Folder and file creation](https://tutsplus.com/lesson/lightning-fast-folder-and-file-creation/)
+- If you are already familiar with regular expressions, the [regular expressions](https://tutsplus.com/lesson/regular-expressions-in-sublime/) screencast may be helpful.
 
-You will need [this Sublime Text syntax bundle][13] to properly display SAS files ([see instructions][14]). If you are using a Mac, you will also need to install `sasmono.ttf` (the SAS display font) on your Mac ([see instructions][15]).
+You will need [this Sublime Text syntax bundle](TODO) to properly display SAS files ([see instructions](TODO)). If you are using a Mac, you will also need to install `sasmono.ttf` (the SAS display font) on your Mac ([see instructions](TODO)).
 
 ## Getting started
 Let's say you want to create a new project called `cancer` using `sas-flow`. Here's what to do:
 
-1. [Download][16] the `sas-flow` template and unzip. Rename the unzipped folder `cancer` and move it to an appropriate place on your computer.
+1. [Download](https://github.com/masnick/sas-flow/archive/master.zip) the `sas-flow` template and unzip. Rename the unzipped folder `cancer` and move it to an appropriate place on your computer.
 2. Open Sublime Text and go to Project \> Add Folder To Project. Navigate to and select the `cancer` folder you just moved. You should have a window that looks like this:
 
 	> subl1.png
@@ -142,19 +142,19 @@ Let's say you want to create a new project called `cancer` using `sas-flow`. Her
 
 ## Other resources
 
-- [Using SAS on a Mac][17] - instructions for setting up SAS in a Windows virtual machine using [VirtalBox][18] on a Mac.
+- [Using SAS on a Mac](https://www.evernote.com/shard/s11/sh/6706f98f-1173-47b1-bab9-980bd30f59a7/01d561add313c923b9bcf0390eaaf81b) - instructions for setting up SAS in a Windows virtual machine using [VirtalBox](https://www.virtualbox.org/) on a Mac.
 
 ## What's next?
 
-- `sas-flow` works great with [git][19], so the documentation should include some instructions for getting started with it.
+- `sas-flow` works great with [git](http://git-scm.com/), so the documentation should include some instructions for getting started with it.
 - Add explanation of Stata support.
 - A "Getting started" screencast would probably be helpful.
 
 ## Author
 
-[Max Masnick][20], Department of Epidemiology and Public Health, University of Maryland, Baltimore. You can [contact me here][21].
+[Max Masnick](http://www.maxmasnick.com), Department of Epidemiology and Public Health, University of Maryland, Baltimore. You can [contact me here](http://www.maxmasnick.com/contact).
 
-## License ([MIT][22])
+## License ([MIT](http://opensource.org/licenses/MIT))
 
 Copyright (c) 2013 Max Masnick
 
@@ -163,26 +163,3 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-[1]:	http://www.sublimetext.com/
-[2]:	http://git-scm.com/
-[3]:	http://support.sas.com/rnd/base/datastep/index.html
-[4]:	http://www.sublimetext.com/
-[5]:	https://en.wikipedia.org/wiki/Regular_expression
-[6]:	https://en.wikipedia.org/wiki/Anti-pattern
-[7]:	http://net.tutsplus.com/articles/news/perfect-workflow-in-sublime-text-free-course/
-[8]:	https://tutsplus.com/lesson/installation-and-base-settings/
-[9]:	https://tutsplus.com/lesson/multiple-cursors-and-incremental-search/
-[10]:	https://tutsplus.com/lesson/configuring-and-mastering-split-windows/
-[11]:	https://tutsplus.com/lesson/lightning-fast-folder-and-file-creation/
-[12]:	https://tutsplus.com/lesson/regular-expressions-in-sublime/
-[13]:	TODO
-[14]:	TODO
-[15]:	TODO
-[16]:	https://github.com/masnick/sas-flow/archive/master.zip
-[17]:	https://www.evernote.com/shard/s11/sh/6706f98f-1173-47b1-bab9-980bd30f59a7/01d561add313c923b9bcf0390eaaf81b
-[18]:	https://www.virtualbox.org/
-[19]:	http://git-scm.com/
-[20]:	http://www.maxmasnick.com
-[21]:	http://www.maxmasnick.com/contact
-[22]:	http://opensource.org/licenses/MIT
