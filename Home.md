@@ -62,8 +62,8 @@ __For a small project__, you should create two additional files in this folder t
 
 __For a more complex project__, you should additionally create a `project_name/sas/cleaning/` and/or a `project_name/sas/analysis/` folder and save your SAS code in multiple files in this folder. This makes it easier to run individual portions of the analysis. If you do this, each file should be independent (i.e. can be run in any order). If you do this, you can use the same technique used in `project_name/sas/master.sas` to reference the additional cleaning and analysis files. For example:
 
-\`\`\`
-\`/* project\_name/sas/master.sas */
+```
+/* project\_name/sas/master.sas */
 %INCLUDE "bootstrap.sas";;
 %INCLUDE "cleaning.sas";;
 %INCLUDE "analysis.sas";;
@@ -75,8 +75,8 @@ __For a more complex project__, you should additionally create a `project_name/s
 /* project\_name/sas/cleaning.sas */
 %INCLUDE "analysis/descriptive.sas";;
 %INCLUDE "analysis/bivariate.sas";;
-\`\`\`
-\`
+```
+
 You should never modify study data in any file except `cleaning.sas` or files in `cleaning/`. This means you can run the cleaning code once, and then just run analysis code (or parts of it), which will be faster than running all your code each time you make a change.
 
 #### The sas output folder (`project_name/sasout/`)
