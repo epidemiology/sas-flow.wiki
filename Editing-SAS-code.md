@@ -1,8 +1,10 @@
 There are massive time-saving benefits from using [Sublime Text](http://www.sublimetext.com/) to edit SAS code rather than the built-in SAS editor. `sas-flow` is build specifically for use with Sublime Text, which is a cross-platform general purpose text editing application (i.e. Notepad on steroids).
 
+![Screen shot of Sublime Text](subl1.png)
+
 The power of Sublime Text is best shown by example. Let's say you need to recode `'N/A'` to `' '` (missing) for a bunch of variables. Starting by copying the variable names from the first row of an Excel file, you can do the following in Sublime Text (playback is in real time):
 
-> GIF here
+![Animation showing multiple cursors in Sublime Text](subl_modifiers.gif)
 
 Extrapolating from this simple example, it should be apparent how much time Sublime Text could save you. Specifically, Sublime Text offers the following advantages over the SAS editor:
 
