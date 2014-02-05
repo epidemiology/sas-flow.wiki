@@ -5,7 +5,7 @@ Let's say you want to create a new project called `cancer` using `sas-flow`. Her
 
   > subl1.png
 
-3. Open `cancer/sas/bootstrap-example.sas` and modify the paths to reflect the absolute path to the `cancer` folder on your computer (e.g. `c:\work\projects\cancer\`). Save this file as `cancer/sas/bootstrap.sas\`.
+3. Open `cancer/sas/bootstrap-example.sas` and modify the paths to reflect the absolute path to the `cancer` folder on your computer (e.g. `c:\work\projects\cancer\`). Save this file as `cancer/sas/bootstrap.sas`.
 
   If you are running SAS in a virtual machine, you'll need to share the `cancer` folder with your VM and use the path to the shared folder here. I would use `\\VBOXSRV\cancer\` on my VirtualBox VM.
 4. Open `cancer/sas/bootstrap.sas` in SAS and run the entire file. (You have to do this once every time you re-launch SAS to load in the default paths.)
