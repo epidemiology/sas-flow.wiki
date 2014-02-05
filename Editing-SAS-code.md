@@ -35,10 +35,19 @@ You will need [this Sublime Text syntax bundle](TODO) to properly display SAS fi
 
 ```json
 {
-  "shell_cmd": "rm -rf out/images; mkdir out/images; VBoxManage controlvm \"YOUR VM NAME HERE\" keyboardputscancode 3d bd"
+  "shell_cmd": "VBoxManage controlvm \"YOUR VM NAME HERE\" keyboardputscancode 3d bd"
 }
 ```
 
 3. Finally, open up SAS and open `master.sas` (this assumes you have already set up and ran `bootstrap.sas`). Leave the cursor in the SAS Editor window where `master.sas` is open. It's crucial that the focus remains on this editor window for this system to work.
 
 4. Switch back to Sublime Text and make sure the new build system you just set up is checked under Tools > Build System. Then open `analysis.sas`, add some SAS code and press `cmd-b`. This should trigger SAS to run `master.sas` in the background. You should be able to change your SAS code and run it again without needing to switch to your Windows VM.
+
+If you are annoyed by SAS creating lots of images in the `sas/out/images` folder, you can change your build command to delete this folder every time you run the build command. Note that this is a __dangerous command__ because it uses `rm -rf` (delete everything without asking). If this is misconfigured, it could result in data loss. __Proceed at your own risk.__
+
+Here's that scary build command:
+```json
+{
+  "shell_cmd": "rm -rf out/images; mkdir out/images; VBoxManage controlvm \"YOUR VM NAME HERE\" keyboardputscancode 3d bd"
+}
+```
