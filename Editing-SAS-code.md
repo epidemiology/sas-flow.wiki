@@ -25,7 +25,9 @@ New Sublime Text users should watch [this free screencast series](http://net.tut
 - [Folder and file creation](https://tutsplus.com/lesson/lightning-fast-folder-and-file-creation/)
 - If you are already familiar with regular expressions, the [regular expressions](https://tutsplus.com/lesson/regular-expressions-in-sublime/) screencast may be helpful.
 
-You will need [this Sublime Text syntax bundle](TODO) to properly display SAS files ([see instructions](TODO)). If you are using a Mac, you will also need to install `sasmono.ttf` (the SAS display font) on your Mac. You can [download the font from here](http://www.sas.com/techsup/download/pc/sas9fonts.zip.txt) (remove the `.txt` extension on the file that downloads and unzip; double-click `sasmono.ttf` to install it).
+You will need [this Sublime Text syntax bundle](sas.tmbundle.zip) to properly display SAS files (install by opening Sublime Text, going to Sublime Text > Preferences > Browse Packages..., and unzipping `sas.tmbundle.zip` in the folder that opens.).
+
+If you are using a Mac, you will also need to install `sasmono.ttf` (the SAS display font) on your Mac. You can [download the font from here](http://www.sas.com/techsup/download/pc/sas9fonts.zip.txt) (remove the `.txt` extension on the file that downloads and unzip; double-click `sasmono.ttf` to install it).
 
 ### Running SAS code from Sublime Text
 
