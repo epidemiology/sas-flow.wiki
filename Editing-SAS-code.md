@@ -24,3 +24,21 @@ New Sublime Text users should watch [this free screencast series](http://net.tut
 - If you are already familiar with regular expressions, the [regular expressions](https://tutsplus.com/lesson/regular-expressions-in-sublime/) screencast may be helpful.
 
 You will need [this Sublime Text syntax bundle](TODO) to properly display SAS files ([see instructions](TODO)). If you are using a Mac, you will also need to install `sasmono.ttf` (the SAS display font) on your Mac. You can [download the font from here](http://www.sas.com/techsup/download/pc/sas9fonts.zip.txt) (remove the `.txt` extension on the file that downloads and unzip; double-click `sasmono.ttf` to install it).
+
+### Running SAS code from Sublime Text
+
+(This assumes you are running Windows as a guest in VirtualBox with either Mac OS or Linux as the host.)
+
+1. First, figure out what your virtual machine is called. With SAS running, open up Terminal.app on Mac OS and run `VBoxManage list runningvms`. You should see the name of your VM in quotes followed by a [uuid](http://en.wikipedia.org/wiki/Universally_unique_identifier).
+
+2. Then, open up Sublime Text in your host OS and go to Tools > Build System > New Build System. Replace the default with the following, replacing `YOUR VM NAME HERE` with the name of your VM, and save the file in Sublime.
+
+```json
+{
+  "shell_cmd": "rm -rf out/images; mkdir out/images; VBoxManage controlvm \"YOUR VM NAME HERE\" keyboardputscancode 3d bd"
+}
+```
+
+3. Finally, open up SAS and open `master.sas` (this assumes you have already set up and ran `bootstrap.sas`). Leave the cursor in the SAS Editor window where `master.sas` is open. It's crucial that the focus remains on this editor window for this system to work.
+
+4. Switch back to Sublime Text and make sure the new build system you just set up is checked under Tools > Build System. Then open `analysis.sas`, add some SAS code and press `cmd-b`. This should trigger SAS to run `master.sas` in the background. You should be able to change your SAS code and run it again without needing to switch to your Windows VM.
