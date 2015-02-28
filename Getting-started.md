@@ -1,6 +1,6 @@
 Let's say you want to create a new project called `cancer` using `sas-flow`. Here's what to do:
 
-1. [Download](https://github.com/masnick/sas-flow/archive/master.zip) the `sas-flow` template and unzip. Rename the unzipped folder `cancer` and move it to an appropriate place on your computer.
+1. [Download](https://github.com/epidemiology/sas-flow/archive/master.zip) the `sas-flow` template and unzip. Rename the unzipped folder `cancer` and move it to an appropriate place on your computer.
 2. Open Sublime Text and go to Project > Add Folder To Project. Navigate to and select the `cancer` folder you just moved. You should have a window that looks like this:
 
   > subl1.png
